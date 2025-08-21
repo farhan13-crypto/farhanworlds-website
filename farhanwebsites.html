@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<!-- saved from url=(0032)http://127.0.0.1:5500/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <title>meri website</title>
+    <style>
+        body {
+            font-family: arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f0f2f5;
+        }
+        header {
+            background: #0077cc;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        nav {
+            background: #333;
+            display: flex;
+            justify-content: center;
+        }
+        nav a:hover {
+            background: #575757;
+        }
+        .container {
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 15px 0;
+            box-shadow: 0px 2px 6px rgba(0,0,0,0,2);
+        }
+         footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            bottom: 0;
+            width: 100;
+         }
+         button {
+            background: #0077cc;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+            border-radius: 5px;
+         }
+        button:hover {
+            background: #005fa3;
+        }
+        </style>
+        
+        </head><body>
+            <header>
+                <hh1>Meri Website</hh1>
+                <p>Welcome to my advice html page!</p>
+            </header>
+
+            <nav>
+                <a href="http://127.0.0.1:5500/index.html#">Home</a>
+                <a href="http://127.0.0.1:5500/index.html#">About</a>
+                <a href="http://127.0.0.1:5500/index.html#">Service</a>
+                <a href="http://127.0.0.1:5500/index.html#">Contect</a>
+            </nav>
+            
+            <div class="container">
+            </div>
+               <h2>About Me</h2>
+               <p>Yeh Mere Demo Advanced Html + Css page hai. Aap isko modifi karke apni website bana sakte ho.</p>
+               <div>
+
+               </div>
+                    <h2>Click Button Example</h2>
+                    <button onclick="alert(hello Dosti&#39;)">Click Me</button>
+               
+            
+            
+            <footer>
+                <p> 2025 Meri website | All Rights Rserved</p>
+            </footer>
+        <!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+               
+        
+    </body></html>
